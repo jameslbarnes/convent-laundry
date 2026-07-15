@@ -2,7 +2,7 @@
 
 Three tiers, from "just get a washer" to "run a laundromat."
 
-> **Updated July 2026.** Originally researched April 2026. What changed: 2026 steel/aluminum tariffs pushed appliance prices up 15-19% industry-wide, and most manufacturers took Feb/Mar 2026 price increases. Residential pairs still land in the $1,400-$1,700 range if you buy on sale — but the sales matter more now. July 4th promos just ended; the next good windows are Labor Day and October clearance.
+> **Updated July 2026.** Originally researched April 2026. What changed: 2026 steel/aluminum tariffs pushed appliance prices up 15-19% industry-wide, and most manufacturers took Feb/Mar 2026 price increases. Residential pairs still land in the $1,400-$1,700 range if you buy on sale — but the sales matter more now. July 4th promos just ended; the next good windows are Labor Day and October clearance. This revision also adds **loads-per-day capacity** for each option so you can size to expected demand.
 
 ## Option 1: Residential Set ($1,200-$1,800)
 
@@ -32,7 +32,13 @@ Speed Queen TC5 washer ($1,499, up from $1,449 in April) + DR5 gas dryer ($1,499
 
 **Gas vs. electric dryer:** Gas costs ~$4/month to run vs ~$10/month electric. At community-level usage the gas premium pays for itself fast.
 
-**What this gets you:** Free laundry for residents and friends. No revenue, but immediate quality-of-life improvement.
+**How many loads/day?** A residential washer runs ~50-60 min/cycle and a dryer ~45-60 min (longer for heavy or bulky loads). Because the two run in parallel — the washer starts load 2 while the dryer finishes load 1 — throughput is gated by the slower machine, effectively **~1 load/hour**. The dryer is almost always the bottleneck, especially with top-load washers that spin out less water going in.
+
+- **Theoretical max (24 hr, back-to-back):** ~16-24 loads
+- **Realistic supervised day (~12 active hours, allowing for changeover and folding):** **~8-12 loads/day**
+- **Casual unsupervised use:** ~4-6 loads/day
+
+That's enough for a household of residents plus friends. A Speed Queen commercial-grade set is a bit faster (wash cycles ~28-40 min) but the dryer still caps you around the same range. If the dryer is running all day with a queue behind it, that's your signal to move to Option 2 — and adding a second dryer is the cheapest way to raise the ceiling first, since it's the piece that saturates soonest.
 
 ---
 
@@ -51,6 +57,13 @@ Speed Queen TC5 washer ($1,499, up from $1,449 in April) + DR5 gas dryer ($1,499
 | **Total** | **$40,000-$60,000** |
 
 **Monthly operating costs:** $800-$2,000 (water, gas, electric, maintenance)
+
+**How many loads/day?** Commercial front-loaders run a tighter cycle (~25-35 min wash) and extract far more water, so dryers keep up better. Industry planning figure is **5-8 turns per machine per day**. For this 3-washer / 4-dryer-pocket room:
+- Washers: 3 × 6 turns = **~18 wash loads/day**
+- Dryer pockets: 4 × 6 turns = **~24 dry loads/day**
+- Sustained comfortable throughput: **~18-20 loads/day**, with headroom in the dryers
+
+That's roughly 2× a residential setup and enough to serve residents plus real neighborhood walk-in traffic.
 
 **Revenue:** At $4-5/wash and $2/dry, with 3-5 turns/day per machine:
 - Washers: 3 machines x 4 loads/day x 30 days x $4.50 = $1,620
@@ -90,6 +103,8 @@ Speed Queen TC5 washer ($1,499, up from $1,449 in April) + DR5 gas dryer ($1,499
 | Maintenance | $500-$1,500 |
 | Insurance | $150-$400 |
 | **Net profit** | **$3,000-$10,000/month** |
+
+**How many loads/day?** At 5-8 turns per machine and 15-20 machines, a full laundromat handles **~100-140 loads/day** (washers), with dryer pockets sized to match. This is genuine business-scale volume — it only makes sense if the space is a public-facing laundromat, not an amenity for residents.
 
 **Industry benchmarks:**
 - Revenue per machine: $300-$600/month gross, $150-$200 net
@@ -156,11 +171,11 @@ At $5-6 vend price with $0.60-$1.00 in utilities, there's significant per-load m
 
 Honest assessment:
 
-| Scale | Monthly Net | Verdict |
-|---|---|---|
-| 1-2 residential machines | $200-$500 | Covers its own costs. Not a revenue source. |
-| 5 commercial machines | $800-$1,500 | Meaningful. Could cover a chunk of rent/utilities. |
-| 15-20 machines (real laundromat) | $3,000-$10,000 | Real money. Could anchor a community space. |
+| Scale | Loads/Day | Monthly Net | Verdict |
+|---|---|---|---|
+| 1-2 residential machines | ~8-12 | $200-$500 | Covers its own costs. Not a revenue source. |
+| 5 commercial machines | ~18-20 | $800-$1,500 | Meaningful. Could cover a chunk of rent/utilities. |
+| 15-20 machines (real laundromat) | ~100-140 | $3,000-$10,000 | Real money. Could anchor a community space. |
 
 The economics work best when **laundry is the primary use of the space** with community programming layered on top — not the reverse. A few machines in a corner won't fund much.
 
